@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VinFast An Khánh — Showroom Ô tô điện chính hãng</title>
+<meta name="description" content="Đại lý VinFast An Khánh: giá lăn bánh cập nhật cho toàn bộ dòng xe điện VinFast — VF3, VF5, VF6, VF7, VF8, VF9, Minio Green, Limo Green, EC Van, VF MPV 7. Tư vấn trực tiếp, hỗ trợ trả góp, giao xe tận nhà.">
+<meta name="keywords" content="VinFast An Khánh, xe điện VinFast, giá lăn bánh VinFast, VF3, VF5, VF6, VF7, VF8, VF9, Minio Green, Limo Green, EC Van, VF MPV 7">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VinFast An Khánh — Showroom Ô tô điện chính hãng">
+<meta property="og:description" content="Giá lăn bánh cập nhật toàn bộ dòng xe điện VinFast. Tư vấn trực tiếp, không qua trung gian.">
+<meta property="og:image" content="https://vinfastgiare.vn/public/images/1735273272-Vinfast-VF8-Lux-Plus-Mau-Do-Noc-Den-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg">
+<meta name="theme-color" content="#0D1013">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230D1013'/%3E%3Ccircle cx='50' cy='50' r='10' fill='%2300E6A0'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0D1013;
+    --bg-elev:#151920;
+    --bg-elev-2:#1C222B;
+    --line:#262D38;
+    --volt:#00E6A0;
+    --volt-dim:#00A876;
+    --blue:#3D8BFD;
+    --copper:#FF7A45;
+    --text:#EDF1F5;
+    --text-muted:#8B93A1;
+    --text-faint:#5B6472;
+    --radius:14px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{font-family:'Space Grotesk',sans-serif;}
+  .mono{font-family:'JetBrains Mono',monospace;}
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 24px;}
+
+  /* ===== progress rail (signature element) ===== */
+  #rail{
+    position:fixed; top:0; left:0; height:3px; width:0%;
+    background:linear-gradient(90deg,var(--volt),var(--blue));
+    z-index:999; transition:width .1s linear;
+  }
+
+  /* ===== header ===== */
+  header{
+    position:sticky; top:0; z-index:100;
+    background:rgba(13,16,19,.86); backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; padding:16px 24px;}
+  .logo{display:flex; align-items:center; gap:10px; font-family:'Space Grotesk'; font-weight:700; font-size:19px; letter-spacing:.2px;}
+  .logo .dot{width:9px; height:9px; border-radius:50%; background:var(--volt); box-shadow:0 0 12px var(--volt);}
+  .logo span.sub{color:var(--text-muted); font-weight:500; font-size:13px; font-family:'Inter'; margin-left:2px;}
+  nav.links{display:flex; gap:26px; font-size:14px; color:var(--text-muted);}
+  nav.links a:hover{color:var(--text);}
+  .hotline-badge{
+    display:flex; align-items:center; gap:10px; background:var(--bg-elev-2);
+    border:1px solid var(--line); border-radius:100px; padding:8px 16px 8px 14px;
+    font-family:'JetBrains Mono'; font-size:13px; font-weight:600; color:var(--volt);
+  }
+  .hotline-badge .pulse{width:7px; height:7px; border-radius:50%; background:var(--volt); animation:pulse 1.6s infinite;}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(0,230,160,.55);}70%{box-shadow:0 0 0 8px rgba(0,230,160,0);}100%{box-shadow:0 0 0 0 rgba(0,230,160,0);}}
+  @media(max-width:860px){nav.links{display:none;}}
+
+  /* ===== hero ===== */
+  .hero{
+    position:relative; overflow:hidden; padding:88px 0 64px;
+    background:radial-gradient(1200px 500px at 15% -10%, rgba(61,139,253,.18), transparent 60%),
+               radial-gradient(900px 500px at 90% 0%, rgba(0,230,160,.14), transparent 60%);
+  }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px; font-family:'JetBrains Mono'; font-size:12.5px;
+    color:var(--volt); border:1px solid rgba(0,230,160,.35); background:rgba(0,230,160,.07);
+    padding:6px 12px; border-radius:100px; margin-bottom:22px; letter-spacing:.03em;
+  }
+  .hero h1{
+    font-size:clamp(38px,5.4vw,64px); font-weight:700; letter-spacing:-.02em; line-height:1.04;
+    max-width:820px; margin-bottom:22px;
+  }
+  .hero h1 em{font-style:normal; color:var(--volt);}
+  .hero p.lead{font-size:17px; color:var(--text-muted); max-width:560px; margin-bottom:34px;}
+  .cta-row{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:56px;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px; padding:14px 24px; border-radius:10px;
+    font-weight:600; font-size:14.5px; cursor:pointer; border:1px solid transparent;
+  }
+  .btn-primary{background:var(--volt); color:#04140E;}
+  .btn-primary:hover{background:#1FF0B2;}
+  .btn-ghost{border-color:var(--line); color:var(--text);}
+  .btn-ghost:hover{border-color:var(--text-faint);}
+
+  .stat-strip{
+    display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid var(--line);
+  }
+  .stat-strip div{padding:22px 24px 0; border-right:1px solid var(--line);}
+  .stat-strip div:last-child{border-right:none;}
+  .stat-strip .num{font-family:'Space Grotesk'; font-size:28px; font-weight:700; color:var(--volt);}
+  .stat-strip .lbl{font-size:12.5px; color:var(--text-muted); margin-top:4px;}
+  @media(max-width:760px){.stat-strip{grid-template-columns:repeat(2,1fr);} .stat-strip div{border-right:none; border-bottom:1px solid var(--line); padding-bottom:18px;}}
+
+  /* ===== section shell ===== */
+  section.block{padding:72px 0; border-top:1px solid var(--line);}
+  .block-head{display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:36px; flex-wrap:wrap;}
+  .block-head h2{font-size:clamp(24px,3vw,32px); font-weight:700; letter-spacing:-.01em;}
+  .block-head p{color:var(--text-muted); font-size:14.5px; max-width:440px;}
+  .index-tag{font-family:'JetBrains Mono'; font-size:12px; color:var(--text-faint); letter-spacing:.08em; text-transform:uppercase; margin-bottom:10px;}
+
+  /* quick jump dots */
+  .jumpnav{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:8px;}
+  .jumpnav a{
+    font-size:12.5px; font-family:'JetBrains Mono'; color:var(--text-muted);
+    border:1px solid var(--line); padding:6px 12px; border-radius:100px;
+  }
+  .jumpnav a:hover{border-color:var(--volt); color:var(--volt);}
+
+  /* ===== filter/sort bar ===== */
+  .filter-bar{display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; margin-bottom:28px;}
+  .filter-chips{display:flex; gap:8px; flex-wrap:wrap;}
+  .filter-chips button{
+    font-family:'JetBrains Mono'; font-size:12.5px; font-weight:600; color:var(--text-muted);
+    border:1px solid var(--line); padding:8px 16px; border-radius:100px; background:transparent; cursor:pointer;
+    transition:border-color .15s, color .15s, background .15s;
+  }
+  .filter-chips button:hover{border-color:var(--text-faint); color:var(--text);}
+  .filter-chips button.active{background:var(--volt); color:#04140E; border-color:var(--volt);}
+  .sort-select{
+    font-family:'JetBrains Mono'; font-size:12.5px; font-weight:600; color:var(--text);
+    background:var(--bg-elev-2); border:1px solid var(--line); padding:9px 14px; border-radius:8px; cursor:pointer;
+  }
+  .filter-empty{padding:60px 20px; text-align:center; color:var(--text-muted); font-size:14px; grid-column:1/-1;}
+
+  /* ===== model grid (thẻ gọn) ===== */
+  .model-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  @media(max-width:980px){.model-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:640px){.model-grid{grid-template-columns:1fr;}}
+
+  .model-card{
+    background:var(--bg-elev); border:1px solid var(--line); border-radius:var(--radius);
+    overflow:hidden; display:flex; flex-direction:column; transition:border-color .15s, transform .15s;
+  }
+  .model-card:hover{border-color:var(--volt-dim); transform:translateY(-2px);}
+  .model-card .visual{position:relative; background:#080a0c; aspect-ratio:4/3;}
+  .model-card .visual img{width:100%; height:100%; object-fit:cover;}
+  .model-card .visual .badge-sold{
+    position:absolute; top:12px; left:12px; background:rgba(0,0,0,.55); backdrop-filter:blur(4px);
+    border:1px solid var(--line); font-family:'JetBrains Mono'; font-size:10.5px; color:var(--volt);
+    padding:4px 9px; border-radius:100px;
+  }
+  .model-card .visual .badge-cat{
+    position:absolute; top:12px; right:12px; background:rgba(0,0,0,.55); backdrop-filter:blur(4px);
+    border:1px solid var(--line); font-family:'JetBrains Mono'; font-size:10px; color:var(--text-muted);
+    padding:4px 9px; border-radius:100px; text-transform:uppercase; letter-spacing:.04em;
+  }
+  .model-card .info{padding:18px 18px 20px; display:flex; flex-direction:column; flex:1;}
+  .model-card .info h3{font-size:16.5px; font-weight:700; margin-bottom:4px;}
+  .model-card .info .tagline{color:var(--text-muted); font-size:12px; margin-bottom:12px; line-height:1.4;}
+  .price-box{margin-bottom:10px;}
+  .price-now{font-family:'JetBrains Mono'; font-size:19px; font-weight:700; color:var(--volt);}
+  .price-old{font-family:'JetBrains Mono'; font-size:11.5px; color:var(--text-faint); text-decoration:line-through; margin-left:6px; display:block; margin-top:2px;}
+  .price-save{display:inline-block; margin-left:0; margin-top:4px; font-size:10.5px; background:rgba(255,122,69,.14); color:var(--copper); border:1px solid rgba(255,122,69,.35); padding:2px 7px; border-radius:100px; font-weight:600;}
+  .swatch-label{font-size:10.5px; color:var(--text-faint); text-transform:uppercase; letter-spacing:.06em; margin-bottom:6px;}
+  .swatches{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px;}
+  .swatch{
+    width:20px; height:20px; border-radius:50%; border:2px solid var(--line); cursor:pointer;
+    position:relative; transition:transform .15s, border-color .15s; flex:none;
+  }
+  .swatch:hover{transform:translateY(-2px);}
+  .swatch.active{border-color:var(--volt); box-shadow:0 0 0 2px rgba(0,230,160,.18);}
+  .sold-line{font-size:11.5px; color:var(--text-muted); margin-top:auto; padding-top:12px; border-top:1px dashed var(--line);}
+  .sold-line b{color:var(--text);}
+  .info .actions{display:flex; gap:8px; margin-top:14px; flex-wrap:wrap;}
+  .btn-sm{padding:9px 14px; font-size:12.5px; border-radius:8px; flex:1; justify-content:center;}
+  .btn-detail{
+    display:flex; align-items:center; justify-content:center; gap:6px; margin-top:8px; width:100%;
+    font-family:'JetBrains Mono'; font-size:11.5px; font-weight:600; color:var(--blue);
+    border:1px solid var(--line); padding:9px 12px; border-radius:8px; background:transparent; cursor:pointer;
+    transition:border-color .15s, color .15s;
+  }
+  .btn-detail:hover{border-color:var(--blue); color:var(--text);}
+
+  /* ===== lead form (để lại số điện thoại) ===== */
+  .lead-section{background:linear-gradient(135deg, rgba(0,230,160,.08), rgba(61,139,253,.06)); border:1px solid var(--line); border-radius:20px; padding:44px; display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center;}
+  @media(max-width:860px){.lead-section{grid-template-columns:1fr; padding:28px;}}
+  .lead-copy h2{font-size:clamp(22px,2.8vw,28px); margin-bottom:12px;}
+  .lead-copy p{color:var(--text-muted); font-size:14.5px; margin-bottom:20px; max-width:420px;}
+  .lead-bullets{list-style:none;}
+  .lead-bullets li{font-size:13.5px; color:var(--text-muted); padding:6px 0 6px 22px; position:relative;}
+  .lead-bullets li::before{content:"✓"; position:absolute; left:0; color:var(--volt); font-weight:700;}
+  .lead-form{background:var(--bg-elev); border:1px solid var(--line); border-radius:14px; padding:24px;}
+  .lead-form .f-row{margin-bottom:14px;}
+  .lead-form label{display:block; font-size:12px; color:var(--text-faint); text-transform:uppercase; letter-spacing:.05em; margin-bottom:6px;}
+  .lead-form input, .lead-form select{
+    width:100%; background:var(--bg-elev-2); border:1px solid var(--line); border-radius:8px;
+    padding:12px 14px; color:var(--text); font-family:'Inter'; font-size:14px;
+  }
+  .lead-form input:focus, .lead-form select:focus{outline:none; border-color:var(--volt-dim);}
+  .lead-form .btn{width:100%; justify-content:center;}
+  .lead-note{font-size:11.5px; color:var(--text-faint); margin-top:12px; text-align:center;}
+  .lead-success{display:none; text-align:center; padding:20px 0;}
+  .lead-success.show{display:block;}
+  .lead-success .ok-icon{font-size:34px; margin-bottom:10px;}
+  .lead-success h3{font-size:17px; margin-bottom:8px;}
+  .lead-success p{color:var(--text-muted); font-size:13.5px;}
+
+  /* ===== sticky mobile CTA ===== */
+  .mobile-cta{display:none;}
+  @media(max-width:760px){
+    .mobile-cta{
+      display:flex; position:fixed; bottom:0; left:0; right:0; z-index:500; gap:10px; padding:12px 16px;
+      background:rgba(13,16,19,.95); backdrop-filter:blur(10px); border-top:1px solid var(--line);
+    }
+    .mobile-cta a, .mobile-cta button{flex:1; justify-content:center; text-align:center;}
+    body{padding-bottom:70px;}
+  }
+
+  /* ===== why section ===== */
+  .why-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;}
+  .why-card{background:var(--bg-elev); padding:28px 24px;}
+  .why-card .n{font-family:'JetBrains Mono'; color:var(--volt-dim); font-size:12px; margin-bottom:14px;}
+  .why-card h4{font-size:16px; font-weight:600; margin-bottom:10px;}
+  .why-card p{font-size:13.5px; color:var(--text-muted);}
+  @media(max-width:900px){.why-grid{grid-template-columns:1fr 1fr;}}
+  @media(max-width:560px){.why-grid{grid-template-columns:1fr;}}
+
+  /* ===== news ===== */
+  .news-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  .news-card{border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--bg-elev);}
+  .news-card img{aspect-ratio:16/10; object-fit:cover;}
+  .news-card .n-body{padding:16px 18px 20px;}
+  .news-card .n-date{font-family:'JetBrains Mono'; font-size:11px; color:var(--text-faint); margin-bottom:8px;}
+  .news-card h4{font-size:14.5px; font-weight:600; margin-bottom:8px; line-height:1.35;}
+  .news-card p{font-size:12.8px; color:var(--text-muted); line-height:1.5;}
+  @media(max-width:900px){.news-grid{grid-template-columns:1fr;}}
+
+  /* ===== contact / footer ===== */
+  footer{border-top:1px solid var(--line); background:var(--bg-elev); padding:64px 0 32px;}
+  .contact-grid{display:grid; grid-template-columns:1.2fr 1fr 1fr; gap:40px; margin-bottom:48px;}
+  .contact-grid h4{font-size:13px; text-transform:uppercase; letter-spacing:.08em; color:var(--text-faint); margin-bottom:16px;}
+  .dealer{border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:14px;}
+  .dealer .d-name{font-weight:700; font-size:14.5px; margin-bottom:6px;}
+  .dealer .d-addr{font-size:13px; color:var(--text-muted); margin-bottom:10px;}
+  .dealer .d-phone{font-family:'JetBrains Mono'; color:var(--volt); font-weight:600; font-size:14px;}
+  .policy-list a{display:block; font-size:13.5px; color:var(--text-muted); padding:7px 0; border-bottom:1px solid var(--line);}
+  .policy-list a:hover{color:var(--text);}
+  .cat-list{display:flex; flex-wrap:wrap; gap:8px;}
+  .cat-list a{font-size:12.5px; border:1px solid var(--line); padding:6px 11px; border-radius:100px; color:var(--text-muted);}
+  .cat-list a:hover{color:var(--volt); border-color:var(--volt-dim);}
+  .foot-bottom{display:flex; justify-content:space-between; align-items:center; padding-top:24px; border-top:1px solid var(--line); font-size:12.5px; color:var(--text-faint); flex-wrap:wrap; gap:12px;}
+  @media(max-width:860px){.contact-grid{grid-template-columns:1fr;}}
+
+  /* ===================================================
+     TRANG CHI TIẾT SẢN PHẨM — mở rộng toàn màn hình
+     (không điều hướng sang file khác, cảm giác như 1 tab mới)
+     =================================================== */
+  .detail-page{
+    display:none; position:fixed; inset:0; z-index:2000; background:var(--bg);
+    overflow-y:auto; -webkit-overflow-scrolling:touch;
+  }
+  .detail-page.open{display:block;}
+  .dp-topbar{
+    position:sticky; top:0; z-index:10; display:flex; align-items:center; justify-content:space-between;
+    padding:16px 24px; background:rgba(13,16,19,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line);
+  }
+  .dp-back{
+    display:inline-flex; align-items:center; gap:8px; font-family:'JetBrains Mono'; font-size:13px; font-weight:600;
+    color:var(--text); border:1px solid var(--line); padding:9px 16px; border-radius:100px; background:transparent; cursor:pointer;
+  }
+  .dp-back:hover{border-color:var(--volt); color:var(--volt);}
+
+  .crumb{padding:18px 0; font-size:12.5px; color:var(--text-faint); display:flex; gap:8px; flex-wrap:wrap;}
+  .crumb a:hover{color:var(--volt);}
+  .crumb span{color:var(--text-faint);}
+
+  .product-head{display:grid; grid-template-columns:1.1fr 1fr; gap:36px; padding-bottom:48px;}
+  @media(max-width:900px){.product-head{grid-template-columns:1fr;}}
+
+  .gallery-main{background:#080a0c; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; margin-bottom:12px;}
+  .gallery-main img{width:100%; height:420px; object-fit:cover;}
+  @media(max-width:600px){.gallery-main img{height:280px;}}
+  .gallery-thumbs{display:flex; flex-wrap:wrap; gap:8px;}
+  .gallery-thumbs .thumb{width:56px; height:56px; border-radius:50%; border:2px solid var(--line); cursor:pointer; flex:none; transition:border-color .15s, transform .15s;}
+  .gallery-thumbs .thumb:hover{transform:translateY(-2px);}
+  .gallery-thumbs .thumb.active{border-color:var(--volt); box-shadow:0 0 0 3px rgba(0,230,160,.18);}
+
+  .p-tag{font-family:'JetBrains Mono'; font-size:12px; color:var(--text-faint); text-transform:uppercase; letter-spacing:.08em; margin-bottom:10px;}
+  .p-title{font-size:clamp(24px,3.4vw,32px); font-weight:700; margin-bottom:6px; letter-spacing:-.01em;}
+  .p-tagline{color:var(--text-muted); font-size:14.5px; margin-bottom:20px;}
+  .p-sold{font-size:12.5px; color:var(--text-muted); margin-bottom:22px;}
+  .p-sold b{color:var(--text);}
+
+  .promo-box{border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:24px; background:var(--bg-elev);}
+  .promo-box .promo-title{font-size:13px; font-weight:700; margin-bottom:12px;}
+  .promo-list{list-style:none;}
+  .promo-list li{font-size:13px; color:var(--text-muted); padding:6px 0 6px 22px; position:relative;}
+  .promo-list li::before{content:"✓"; position:absolute; left:0; color:var(--volt); font-weight:700;}
+
+  .p-actions{display:flex; gap:10px; flex-wrap:wrap;}
+
+  .spec-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;}
+  .spec-item{background:var(--bg-elev); padding:18px 20px;}
+  .spec-item .spec-lbl{font-size:11px; color:var(--text-faint); text-transform:uppercase; letter-spacing:.05em; margin-bottom:6px;}
+  .spec-item .spec-val{font-family:'JetBrains Mono'; font-size:15px; font-weight:600;}
+  @media(max-width:860px){.spec-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:520px){.spec-grid{grid-template-columns:1fr;}}
+  .spec-disclaimer{font-size:11.5px; color:var(--text-faint); font-style:italic; margin-top:16px; line-height:1.5;}
+
+  .content-section{margin-bottom:32px;}
+  .content-section h3{font-size:18px; font-weight:700; margin-bottom:10px; color:var(--text);}
+  .content-section p{font-size:14.5px; color:var(--text-muted); line-height:1.75; max-width:820px;}
+
+  .color-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:14px;}
+  .color-item{border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--bg-elev); cursor:pointer; transition:border-color .15s;}
+  .color-item:hover{border-color:var(--volt-dim);}
+  .color-item.active{border-color:var(--volt);}
+  .color-item img{width:100%; aspect-ratio:4/3; object-fit:cover;}
+  .color-item .c-info{padding:10px 12px;}
+  .color-item .c-name{font-size:12.5px; font-weight:600; margin-bottom:2px;}
+  .color-item .c-price{font-family:'JetBrains Mono'; font-size:12px; color:var(--volt);}
+
+  .other-models{display:grid; grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:10px;}
+  .other-models a{border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:13px; color:var(--text-muted); transition:border-color .15s, color .15s; cursor:pointer; display:block;}
+  .other-models a:hover{border-color:var(--volt-dim); color:var(--text);}
+  .other-models a .om-price{display:block; font-family:'JetBrains Mono'; font-size:12px; color:var(--volt); margin-top:4px;}
+</style>
+</head>
+<body>
+
+<div id="rail"></div>
+
+<header>
+  <div class="nav wrap">
+    <div class="logo"><span class="dot"></span>VINFAST <span class="sub">An Khánh</span></div>
+    <nav class="links">
+      <a href="#oto">Ô tô điện</a>
+      <a href="#tintuc">Tin tức</a>
+      <a href="#lienhe">Đại lý</a>
+    </nav>
+    <a class="hotline-badge" href="tel:0911112286"><span class="pulse"></span>09 1111 2286</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">● SHOWROOM 3S VINFAST — KHU VỰC MIỀN BẮC</div>
+    <h1>Toàn bộ danh mục xe điện VinFast,<br><em>giá lăn bánh cập nhật tại An Khánh.</em></h1>
+    <p class="lead">Từ đô thị nhỏ gọn VF3 đến SUV cỡ lớn VF9, xe dịch vụ Limo Green và xe tải EC Van — đầy đủ phiên bản, màu sắc và ưu đãi lăn bánh mới nhất, tư vấn trực tiếp không qua trung gian.</p>
+    <div class="cta-row">
+      <a href="tel:0911112286" class="btn btn-primary">Gọi tư vấn: 09 1111 2286</a>
+      <a href="#oto" class="btn btn-ghost">Xem toàn bộ danh mục ↓</a>
+    </div>
+  </div>
+  <div class="wrap stat-strip">
+    <div><div class="num">10</div><div class="lbl">Dòng ô tô điện</div></div>
+    <div><div class="num">10 năm</div><div class="lbl">Chính sách bảo hành</div></div>
+    <div><div class="num">24/7</div><div class="lbl">Cứu hộ toàn quốc</div></div>
+    <div><div class="num">63/63</div><div class="lbl">Tỉnh thành có xưởng dịch vụ</div></div>
+  </div>
+</section>
+
+<section class="block" id="oto">
+  <div class="wrap">
+    <div class="index-tag">Danh mục 01 — Ô tô điện</div>
+    <div class="block-head">
+      <div>
+        <h2>Chọn dòng xe, đổi màu, xem giá ngay</h2>
+        <p>Lọc theo loại xe hoặc sắp xếp theo giá để tìm nhanh mẫu xe phù hợp.</p>
+      </div>
+      <div class="jumpnav">
+        <a href="#vf3">VF3</a><a href="#vf5">VF5</a><a href="#vf6">VF6</a><a href="#vf7">VF7</a>
+        <a href="#vf8">VF8</a><a href="#vf9">VF9</a><a href="#minio">Minio Green</a><a href="#limo">Limo Green</a>
+        <a href="#ecvan">EC Van</a><a href="#mpv7">VF MPV 7</a>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <div class="filter-chips" id="filter-chips">
+        <button data-cat="all" class="active">Tất cả (10)</button>
+        <button data-cat="suv">SUV</button>
+        <button data-cat="mini">Xe mini đô thị</button>
+        <button data-cat="mpv">MPV 7 chỗ</button>
+        <button data-cat="van">Xe chở hàng</button>
+      </div>
+      <select class="sort-select" id="sort-select">
+        <option value="default">Sắp xếp: Mặc định</option>
+        <option value="price-asc">Giá: Thấp → Cao</option>
+        <option value="price-desc">Giá: Cao → Thấp</option>
+        <option value="bestseller">Bán chạy nhất</option>
+      </select>
+    </div>
+
+    <div class="model-grid" id="model-container"></div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="lead-section">
+      <div class="lead-copy">
+        <div class="index-tag" style="margin-bottom:14px;">Tư vấn miễn phí</div>
+        <h2>Để lại số điện thoại,<br>chúng tôi gọi tư vấn ngay</h2>
+        <p>Không cần chờ đến showroom — để lại thông tin, đội ngũ tư vấn VinFast An Khánh sẽ liên hệ trong thời gian sớm nhất để báo giá lăn bánh chính xác theo dòng xe bạn quan tâm.</p>
+        <ul class="lead-bullets">
+          <li>Phản hồi trong vòng 15 phút giờ hành chính</li>
+          <li>Báo giá lăn bánh chi tiết, không phát sinh</li>
+          <li>Tư vấn trực tiếp, không qua trung gian</li>
+        </ul>
+      </div>
+      <div>
+        <form class="lead-form" id="leadForm">
+          <div id="lead-fields">
+            <div class="f-row">
+              <label for="lead-name">Họ và tên</label>
+              <input type="text" id="lead-name" placeholder="Nguyễn Văn A" required>
+            </div>
+            <div class="f-row">
+              <label for="lead-phone">Số điện thoại</label>
+              <input type="tel" id="lead-phone" placeholder="09xx xxx xxx" required>
+            </div>
+            <div class="f-row">
+              <label for="lead-model">Dòng xe quan tâm</label>
+              <select id="lead-model">
+                <option value="">-- Chọn dòng xe (không bắt buộc) --</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary">Gửi yêu cầu tư vấn</button>
+            <p class="lead-note">Hoặc gọi ngay hotline <a href="tel:0911112286" style="color:var(--volt);">09 1111 2286</a></p>
+          </div>
+          <div class="lead-success" id="lead-success">
+            <div class="ok-icon">✓</div>
+            <h3>Đã ghi nhận yêu cầu!</h3>
+            <p>Cảm ơn bạn, đội ngũ tư vấn sẽ liên hệ trong thời gian sớm nhất qua số điện thoại vừa để lại.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="index-tag">Vì sao chọn VinFast</div>
+    <div class="block-head"><h2>Bốn lý do khách hàng chọn xe điện VinFast</h2></div>
+    <div class="why-grid">
+      <div class="why-card"><div class="n">01 / CHI PHÍ</div><h4>Tiết kiệm chi phí sử dụng</h4><p>Chi phí nhiên liệu và bảo trì thấp hơn đáng kể so với xe xăng nhờ ít bộ phận cơ khí cần bảo dưỡng.</p></div>
+      <div class="why-card"><div class="n">02 / MÔI TRƯỜNG</div><h4>Thân thiện với môi trường</h4><p>Không phát thải CO2 trong quá trình vận hành, góp phần giảm ô nhiễm không khí đô thị.</p></div>
+      <div class="why-card"><div class="n">03 / CÔNG NGHỆ</div><h4>Công nghệ thông minh hiện đại</h4><p>Trợ lý ảo, hệ thống lái tự động cấp cao và cập nhật phần mềm qua mạng (OTA).</p></div>
+      <div class="why-card"><div class="n">04 / HẬU MÃI</div><h4>Chính sách hậu mãi ưu việt</h4><p>Bảo hành 10 năm, mạng lưới trạm sạc rộng khắp và cứu hộ 24/7 trên toàn quốc.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="tintuc">
+  <div class="wrap">
+    <div class="index-tag">Danh mục 02 — Tin tức</div>
+    <div class="block-head"><h2>Tin tức về ô tô điện VinFast</h2></div>
+    <div class="news-grid" id="news-container"></div>
+  </div>
+</section>
+
+<footer id="lienhe">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <h4>Đại lý &amp; Hotline</h4>
+        <div class="dealer">
+          <div class="d-name">VINFAST AN KHÁNH</div>
+          <div class="d-addr">Km8 Đại Lộ Thăng Long, Phường Sơn Đồng, Thành phố Hà Nội</div>
+          <a class="d-phone" href="tel:0911112286">09 1111 2286</a>
+        </div>
+      </div>
+      <div>
+        <h4>Danh mục xe</h4>
+        <div class="cat-list">
+          <a href="#vf9">VF9</a><a href="#vf8">VF8</a><a href="#vf7">VF7</a><a href="#vf6">VF6</a>
+          <a href="#vf5">VF5</a><a href="#vf3">VF3</a><a href="#minio">Minio Green</a>
+          <a href="#ecvan">EC Van</a><a href="#limo">Limo Green</a><a href="#mpv7">VF MPV 7</a>
+        </div>
+      </div>
+      <div>
+        <h4>Chính sách chung</h4>
+        <div class="policy-list">
+          <a href="#">Chính sách bảo hành</a>
+          <a href="#">Chính sách bảo mật thông tin</a>
+          <a href="#">Chính sách vận chuyển</a>
+          <a href="#">Chính sách mua hàng / trả góp</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 VinFast An Khánh. Nội dung tổng hợp tham khảo mang tính minh hoạ.</span>
+      <span class="mono">Trả thẳng · Trả góp · Hàng trưng bày · Nguyên seal nội địa &amp; quốc tế</span>
+    </div>
+  </div>
+</footer>
+
+<div class="detail-page" id="detailPage">
+  <div class="dp-topbar">
+    <button class="dp-back" onclick="closeDetailPage()">← Quay lại danh mục</button>
+    <a class="hotline-badge" href="tel:0911112286"><span class="pulse"></span>09 1111 2286</a>
+  </div>
+
+  <div class="wrap" style="padding-top:8px;">
+    <div class="crumb">
+      <a href="#oto" onclick="closeDetailPage()">Trang chủ</a><span>/</span>
+      <a href="#oto" onclick="closeDetailPage()">Ô tô điện</a><span>/</span>
+      <span id="dp-crumb-name" class="mono"></span>
+    </div>
+
+    <div class="product-head">
+      <div>
+        <div class="gallery-main"><img id="dp-g-main" src="" alt=""></div>
+        <div class="gallery-thumbs" id="dp-g-thumbs"></div>
+      </div>
+      <div>
+        <div class="p-tag">Chi tiết sản phẩm</div>
+        <h1 class="p-title" id="dp-p-name"></h1>
+        <p class="p-tagline" id="dp-p-tagline"></p>
+        <div class="price-box" id="dp-p-price"></div>
+        <p class="p-sold" id="dp-p-sold"></p>
+        <div class="promo-box">
+          <div class="promo-title">Ưu đãi kèm theo</div>
+          <ul class="promo-list" id="dp-p-promo"></ul>
+        </div>
+        <div class="p-actions">
+          <a href="tel:0911112286" class="btn btn-primary btn-sm">Nhận báo giá</a>
+          <a href="tel:0911112286" class="btn btn-ghost btn-sm">Đặt lịch lái thử</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="index-tag">Thông số cơ bản</div>
+      <div class="block-head"><h2>Thông số kỹ thuật</h2></div>
+      <div class="spec-grid" id="dp-spec-grid"></div>
+      <p class="spec-disclaimer">*Thông số kỹ thuật mang tính tham khảo theo công bố của hãng, có thể thay đổi theo từng phiên bản và thời điểm. Vui lòng liên hệ hotline để được tư vấn chính xác nhất trước khi đặt mua.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="index-tag">Mô tả chi tiết</div>
+      <div class="block-head"><h2 id="dp-p-name2"></h2></div>
+      <div class="content-section"><p id="dp-c-intro"></p></div>
+      <div class="content-section"><h3>Ngoại thất</h3><p id="dp-c-exterior"></p></div>
+      <div class="content-section"><h3>Nội thất</h3><p id="dp-c-interior"></p></div>
+      <div class="content-section"><h3>Vận hành</h3><p id="dp-c-performance"></p></div>
+      <div class="content-section"><h3>Kết luận</h3><p id="dp-c-conclusion"></p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="index-tag">Tùy chọn màu sắc</div>
+      <div class="block-head"><h2>Các màu khác của <span id="dp-p-name3"></span></h2></div>
+      <div class="color-grid" id="dp-color-grid"></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="index-tag">Sản phẩm khác</div>
+      <div class="block-head"><h2>Các dòng xe điện VinFast khác</h2></div>
+      <div class="other-models" id="dp-other-models"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-bottom">
+        <span>© 2026 VinFast An Khánh. Nội dung tổng hợp tham khảo mang tính minh hoạ.</span>
+        <button class="dp-back" onclick="closeDetailPage()">← Quay lại danh mục</button>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script>
+/* ===== DỮ LIỆU XE — sửa giá / màu / thông số ở đây ===== */
+const IMG_BASE = "https://vinfastgiare.vn/public/images/";
+
+const models = [
+  {
+    id:"vf3", name:"VinFast VF3", tagline:"Ô tô điện mini đô thị — nhỏ gọn, dễ lái, dễ đỗ.", category:"mini",
+    sold_total: "3,675 xe",
+    desc:"VF3 là mẫu ô tô điện mini cỡ nhỏ, thiết kế vuông vắn cá tính, bán kính quay đầu hẹp và dễ len lỏi trong phố đông. Phù hợp làm xe đi lại hàng ngày, xe gia đình thứ hai hoặc chạy dịch vụ nội đô nhờ chi phí vận hành thấp.",
+    specs:{range:"210 km/sạc đầy (NEDC)", power:"43,7 kW (~59 hp)", torque:"110 Nm", accel:"—", fastcharge:"36 phút (10–70%)", battery:"LFP 18,64 kWh", dims:"3.190 × 1.679 × 1.622 mm", wheelbase:"2.075 mm", clearance:"171 mm", weight:"~953 kg", seats:"4 chỗ"},
+    variants:[
+      {color:"Xanh dương nhạt", hex:"#8FB8DB", img:"1735379405-Vinfast-VF3-Mau-Xanh-Duong-Nhat-Gia-Lan-.jpg", old:307000000, now:268060000, sold:326},
+      {color:"Xanh rêu", hex:"#6B7A4F", img:"1735379114-Vinfast-VF3-Mau-Xanh-Reu-Gia-Lan-Banh-Th.jpg", old:307000000, now:268060000, sold:362},
+      {color:"Xanh dương đậm", hex:"#1F3A6E", img:"1735378995-Vinfast-VF3-Mau-Xanh-Duong-Dam-Gia-Lan-B.jpg", old:299000000, now:268060000, sold:260},
+      {color:"Xám", hex:"#8A8F98", img:"1735378671-Vinfast-VF3-Mau-Xam-Gia-Lan-Banh-Thong-S.jpg", old:299000000, now:268060000, sold:407},
+      {color:"Vàng", hex:"#E8C339", img:"1735378636-Vinfast-VF3-Mau-Vang-Gia-Lan-Banh-Thong-.jpg", old:307000000, now:268060000, sold:354},
+      {color:"Trắng", hex:"#EDEFF1", img:"1735378257-Vinfast-VF3-Mau-Trang-Gia-Lan-Banh-Thong.jpg", old:299000000, now:268060000, sold:625},
+      {color:"Hồng tím", hex:"#B98BC9", img:"1735378100-Vinfast-VF3-Mau-Hong-Tim-Gia-Lan-Banh-Th.jpg", old:307000000, now:268060000, sold:309},
+      {color:"Hồng phấn", hex:"#EEC3CE", img:"1735377563-Vinfast-VF3-Mau-Hong-Phan-Gia-Lan-Banh-T.jpg", old:307000000, now:268060000, sold:1728},
+      {color:"Đỏ", hex:"#C43B3B", img:"1735377429-Vinfast-VF3-Mau-Do-Gia-Lan-Banh-Thong-So.jpg", old:299000000, now:268060000, sold:504},
+    ]
+  },
+  {
+    id:"vf5", name:"VinFast VF5 Plus", tagline:"SUV hạng A — lựa chọn phổ biến nhất tại Việt Nam.", category:"suv",
+    sold_total:"2,371 xe",
+    desc:"VF5 Plus là mẫu SUV điện hạng A bán chạy nhất của VinFast, thiết kế trẻ trung, khoang nội thất rộng rãi so với kích thước tổng thể. Lựa chọn tối ưu cho gia đình trẻ hoặc chạy dịch vụ công nghệ nhờ chi phí hợp lý và chi phí vận hành thấp.",
+    specs:{range:"326 km/sạc đầy (NEDC)", power:"100 kW (~134 hp)", torque:"135 Nm", accel:"~11 giây", fastcharge:"32 phút (10–70%)", battery:"LFP 37,23 kWh", dims:"3.967 × 1.723 × 1.579 mm", wheelbase:"2.514 mm", clearance:"178 mm", weight:"~1.490 kg", seats:"5 chỗ"},
+    variants:[
+      {color:"Xám", hex:"#8A8F98", img:"1750388031-Vinfast-VF5-Plus-Mau-Xam-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:529000000, now:482260000, sold:303},
+      {color:"Vàng", hex:"#E8C339", img:"1750387807-Vinfast-VF5-Plus-Mau-Vang-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:529000000, now:482260000, sold:186},
+      {color:"Xanh dương", hex:"#2D63B8", img:"1750387841-Vinfast-VF5-Plus-Mau-Xanh-Duong-Gia-Lan-.jpg", old:529000000, now:482260000, sold:276},
+      {color:"Trắng", hex:"#EDEFF1", img:"1750387875-Vinfast-VF5-Plus-Mau-Trang-Gia-Lan-Banh-.jpg", old:529000000, now:482260000, sold:1235},
+      {color:"Đỏ", hex:"#C43B3B", img:"1750387905-Vinfast-VF5-Plus-Mau-Do-Gia-Lan-Banh-Tho.jpg", old:529000000, now:482260000, sold:435},
+      {color:"Bạc", hex:"#C8CCD1", img:"1750387922-Vinfast-VF5-Plus-Mau-Bac-Gia-Lan-Banh-Th.jpg", old:529000000, now:482260000, sold:259},
+      {color:"Cam", hex:"#E07B3A", img:"1750387932-Vinfast-VF5-Plus-Mau-Cam-Gia-Lan-Banh-Th.jpg", old:529000000, now:482260000, sold:198},
+      {color:"Đen", hex:"#26282C", img:"1750387944-Vinfast-VF5-Plus-Mau-Den-Gia-Lan-Banh-Th.jpg", old:529000000, now:482260000, sold:259},
+    ]
+  },
+  {
+    id:"vf6", name:"VinFast VF6 Eco/Plus", tagline:"SUV hạng B — cân bằng giữa không gian và vận hành.", category:"suv",
+    sold_total:"3,175 xe",
+    desc:"VF6 là mẫu SUV hạng B với thiết kế cơ bắp, cabin công nghệ và không gian sử dụng linh hoạt. Bản Plus nâng cấp công suất động cơ và trang bị so với bản Eco, phù hợp cho cả gia đình lẫn khách hàng yêu thích cảm giác lái năng động.",
+    specs:{range:"381–460 km/sạc đầy (NEDC)", power:"130 kW (Eco) / 150 kW (Plus)", torque:"250 Nm", accel:"8,9s (Eco) / 6,9s (Plus)", fastcharge:"24 phút (10–70%)", battery:"LFP 59,6 kWh", dims:"4.238 × 1.820 × 1.594 mm", wheelbase:"2.730 mm", clearance:"192 mm", weight:"~1.600 kg", seats:"5 chỗ"},
+    variants:[
+      {color:"Xanh rêu", hex:"#6B7A4F", img:"1735544155-Vinfast-VF6-Mau-Xanh-Reu-Gia-Lan-Banh-Th.jpg", old:689000000, now:632660000, sold:294},
+      {color:"Xanh dương", hex:"#2D63B8", img:"1735544008-Vinfast-VF6-Mau-Xanh-Gia-Lan-Banh-Thong-.jpg", old:689000000, now:632660000, sold:259},
+      {color:"Xám", hex:"#8A8F98", img:"1735543840-Vinfast-VF6-Mau-Xam-Gia-Lan-Banh-Thong-S.jpg", old:689000000, now:632660000, sold:442},
+      {color:"Trắng", hex:"#EDEFF1", img:"1735543699-Vinfast-VF6-Mau-Trang-Gia-Lan-Banh-Thong.jpg", old:689000000, now:632660000, sold:1528},
+      {color:"Đỏ", hex:"#C43B3B", img:"1735543528-Vinfast-VF6-Mau-Do-Gia-Lan-Banh-Thong-So.jpg", old:689000000, now:632660000, sold:652},
+    ]
+  },
+  {
+    id:"vf7", name:"VinFast VF7 Eco/Plus", tagline:"SUV hạng C — thiết kế coupe thể thao.", category:"suv",
+    sold_total:"2,415 xe",
+    desc:"VF7 sở hữu ngôn ngữ thiết kế coupe-SUV thể thao, nội thất trang bị màn hình giải trí lớn cùng trợ lý ảo. Bản Plus dùng cấu hình 2 mô-tơ dẫn động 2 cầu cho khả năng tăng tốc ấn tượng trong phân khúc.",
+    specs:{range:"431–450 km/sạc đầy (NEDC)", power:"150 kW (Eco) / ~260 hp (Plus 2 mô-tơ)", torque:"310–500 Nm", accel:"5,8 giây (Plus)", fastcharge:"24 phút (10–70%)", battery:"70–75,3 kWh", dims:"4.545 × 1.890 × 1.636 mm", wheelbase:"2.840 mm", clearance:"190 mm", weight:"~2.085 kg", seats:"5 chỗ"},
+    variants:[
+      {color:"Đen", hex:"#26282C", img:"1735284324-Vinfast-VF7-Plus-Mau-Den-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:799000000, now:721660000, sold:421},
+      {color:"Xanh dương", hex:"#2D63B8", img:"1735284240-Vinfast-VF7-Plus-Mau-Xanh-Duong-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:799000000, now:721660000, sold:264},
+      {color:"Đỏ", hex:"#C43B3B", img:"1735274460-Vinfast-VF7-Plus-Mau-Do-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:799000000, now:721660000, sold:278},
+      {color:"Trắng", hex:"#EDEFF1", img:"1735274348-Vinfast-VF7-Plus-Mau-Trang-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:799000000, now:721660000, sold:652},
+      {color:"Xanh rêu", hex:"#6B7A4F", img:"1735274080-Vinfast-VF7-Plus-Mau-Xanh-Reu-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:799000000, now:721660000, sold:400},
+      {color:"Xám", hex:"#8A8F98", img:"1735273755-Vinfast-VF7-Plus-Mau-Xam-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:799000000, now:721660000, sold:400},
+    ]
+  },
+  {
+    id:"vf8", name:"VinFast VF8", tagline:"SUV hạng D — thế hệ mới 2026 và bản Eco/Plus.", category:"suv",
+    sold_total:"2,239 xe",
+    desc:"VF8 là mẫu SUV điện hạng D flagship tầm trung của VinFast, không gian nội thất rộng rãi, trang bị cao cấp. Thế hệ mới 2026 nâng cấp toàn diện thiết kế, công nghệ và pin so với bản Eco/Plus trước đó.",
+    specs:{range:"420–471 km/sạc đầy (NEDC)", power:"260 kW (~349 hp, 2 mô-tơ)", torque:"500 Nm", accel:"5,5 giây", fastcharge:"31 phút (10–70%)", battery:"NMC 82 kWh", dims:"4.750 × 1.934 × 1.667 mm", wheelbase:"2.950 mm", clearance:"190 mm", weight:"~2.100 kg", seats:"5 chỗ"},
+    variants:[
+      {color:"2026 · Xanh dương nóc trắng", hex:"#2D63B8", img:"1780548647-Vinfast-VF8-2026-Mau-Xanh-Duong-Noc-Trang-The-He-Moi-Bang-Gia-Lan-Banh-Khuyen-Mai.jpg", old:999000000, now:999000000, sold:123},
+      {color:"2026 · Đen nóc xám", hex:"#26282C", img:"1780548259-Vinfast-VF8-2026-Mau-Den-Noc-Xam-The-He-Moi-Bang-Gia-Lan-Banh-Khuyen-Mai.jpg", old:999000000, now:999000000, sold:118},
+      {color:"2026 · Cam nóc đen", hex:"#E07B3A", img:"1780548063-Vinfast-VF8-2026-Mau-Cam-Noc-Den-The-He-Moi-Bang-Gia-Lan-Banh-Khuyen-Mai.jpg", old:999000000, now:999000000, sold:122},
+      {color:"2026 · Xanh dương", hex:"#3D7FE0", img:"1780547801-Vinfast-VF8-2026-Mau-Xanh-Duong-The-He-Moi-Bang-Gia-Lan-Banh-Khuyen-Mai.jpg", old:999000000, now:999000000, sold:122},
+      {color:"2026 · Tím nóc xám", hex:"#7A5FA8", img:"1780547608-Vinfast-VF8-2026-Mau-Tim-Noc-Xam-The-He-Moi-Bang-Gia-Lan-Banh-Khuyen-Mai.jpg", old:999000000, now:999000000, sold:114},
+      {color:"2026 · Cam nóc trắng", hex:"#E58A46", img:"1780547198-Vinfast-VF8-2026-Mau-Cam-Noc-Trang-The-He-Moi-Bang-Gia-Lan-Banh-Khuyen-Mai.jpg", old:999000000, now:999000000, sold:118},
+      {color:"2026 · Đỏ nóc đen", hex:"#B5342F", img:"1780546920-Vinfast-VF8-2026-Mau-Do-Noc-Den-The-He-Moi-Bang-Gia-Lan-Banh-Khuyen-Mai.jpg", old:999000000, now:999000000, sold:121},
+      {color:"2026 · Cam", hex:"#E07B3A", img:"1780546683-Vinfast-VF8-2026-Mau-Cam-The-He-Moi-Bang-Gia-Lan-Banh-Khuyen-Mai.jpg", old:999000000, now:999000000, sold:117},
+      {color:"2026 · Tím", hex:"#7A5FA8", img:"1780546275-Vinfast-VF8-2026-Mau-Tim-The-He-Moi-Bang-Gia-Lan-Banh-Khuyen-Mai.jpg", old:999000000, now:999000000, sold:106},
+      {color:"2026 · Đen", hex:"#26282C", img:"1780546102-Vinfast-VF8-2026-Mau-Den-The-He-Moi-Bang-Gia-Lan-Banh-Khuyen-Mai.jpg", old:999000000, now:999000000, sold:117},
+      {color:"2026 · Trắng", hex:"#EDEFF1", img:"1780545837-Vinfast-VF8-2026-Mau-Trang-The-He-Moi-Bang-Gia-Lan-Banh-Khuyen-Mai.jpg", old:999000000, now:999000000, sold:112},
+      {color:"2026 · Đỏ", hex:"#C43B3B", img:"1780545312-Vinfast-VF8-2026-Mau-Do-The-He-Moi-Bang-Gia-Lan-Banh.jpg", old:999000000, now:999000000, sold:165},
+      {color:"Eco/Plus · Xanh lá", hex:"#3F8F5B", img:"1751012677-Vinfast-VF8-Eco-Plus-Mau-Xanh-La-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:1019000000, now:862100000, sold:146},
+      {color:"Eco/Plus · Bạc", hex:"#C8CCD1", img:"1751012790-Vinfast-VF8-Eco-Plus-Mau-Bac-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:1019000000, now:862100000, sold:143},
+      {color:"Eco/Plus · Xám", hex:"#8A8F98", img:"1751012745-Vinfast-VF8-Eco-Plus-Mau-Xam-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:1019000000, now:862100000, sold:179},
+      {color:"Eco/Plus · Đỏ nóc đen", hex:"#B5342F", img:"1735273272-Vinfast-VF8-Lux-Plus-Mau-Do-Noc-Den-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:1019000000, now:862100000, sold:198},
+      {color:"Eco/Plus · Đỏ đậm nóc đồng", hex:"#8C2E2E", img:"1735272989-Vinfast-VF8-Lux-Plus-Mau-Do-Dam-Noc-Dong-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:1019000000, now:862100000, sold:234},
+      {color:"Eco/Plus · Đen nóc đồng", hex:"#26282C", img:"1735272732-Vinfast-VF8-Lux-Plus-Mau-Den-Noc-Dong-Gi.jpg", old:1019000000, now:862100000, sold:279},
+      {color:"Eco/Plus · Trắng bạc", hex:"#DCE0E3", img:"1735272179-Vinfast-VF8-Lux-Plus-Mau-Trang-Bac-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:1019000000, now:862100000, sold:349},
+    ]
+  },
+  {
+    id:"vf9", name:"VinFast VF9 Eco/Plus", tagline:"SUV điện cỡ lớn 7 chỗ — flagship của VinFast.", category:"suv",
+    sold_total:"1,534 xe",
+    desc:"VF9 là SUV điện cỡ lớn 7 chỗ, mẫu xe flagship của VinFast với không gian cabin hạng sang, nhiều tiện nghi cao cấp. Phù hợp gia đình đông thành viên hoặc khách hàng cần một chiếc SUV điện toàn diện, quãng đường di chuyển xa.",
+    specs:{range:"438–594 km/sạc đầy (NEDC)", power:"300 kW (~402 hp, 2 mô-tơ)", torque:"620 Nm", accel:"6,5 giây", fastcharge:"35 phút (10–70%)", battery:"NMC 92–123 kWh", dims:"5.118 × 2.000 × 1.696 mm", wheelbase:"3.150 mm", clearance:"189 mm", weight:"~2.540 kg", seats:"7 chỗ"},
+    variants:[
+      {color:"Xanh rêu", hex:"#6B7A4F", img:"1735742954-Vinfast-VF9-Plus-Mau-Xanh-Reu-Gia-Lan-Ba.jpg", old:1499000000, now:1349000000, sold:224},
+      {color:"Xanh dương", hex:"#2D63B8", img:"1735742500-Vinfast-VF9-Plus-Mau-Xanh-Duong-Gia-Lan-.jpg", old:1499000000, now:1349000000, sold:213},
+      {color:"Xám", hex:"#8A8F98", img:"1735741691-Vinfast-VF9-Plus-Mau-Xam-Gia-Lan-Banh-Th.jpg", old:1499000000, now:1349000000, sold:208},
+      {color:"Trắng", hex:"#EDEFF1", img:"1735741568-Vinfast-VF9-Plus-Mau-Trang-Gia-Lan-Banh-.jpg", old:1499000000, now:1349000000, sold:293},
+      {color:"Đỏ", hex:"#C43B3B", img:"1735741119-Vinfast-VF9-Plus-Mau-Do-Gia-Lan-Banh-Tho.jpg", old:1499000000, now:1349000000, sold:204},
+      {color:"Đen", hex:"#26282C", img:"1735740950-Vinfast-VF9-Plus-Mau-Den-Gia-Lan-Banh-Th.jpg", old:1499000000, now:1349000000, sold:227},
+      {color:"Cam", hex:"#E07B3A", img:"1735740530-Vinfast-VF9-Plus-Mau-Cam-Gia-Lan-Banh-Th.jpg", old:1499000000, now:1349000000, sold:176},
+      {color:"Bạc", hex:"#C8CCD1", img:"1735726736-Vinfast-VF9-Plus-Mau-Bac-Gia-Lan-Banh-Th.jpg", old:1499000000, now:1349000000, sold:189},
+    ]
+  },
+  {
+    id:"minio", name:"VinFast Minio Green", tagline:"Xe điện mini giá tốt cho đô thị.", category:"mini",
+    sold_total:"841 xe",
+    desc:"Minio Green là mẫu ô tô điện mini giá tốt, kích thước nhỏ gọn tối ưu cho di chuyển nội đô, dễ đỗ xe trong không gian chật hẹp. Lựa chọn tiết kiệm cho người mới lái hoặc gia đình cần thêm một xe đi lại hàng ngày.",
+    specs:{range:"170 km/sạc đầy (NEDC)", power:"30 kW (~40 hp)", torque:"110 Nm", accel:"—", fastcharge:"Sạc AC tiêu chuẩn ~6 giờ", battery:"LFP 18,6 kWh", dims:"3.140 × 1.599 × 1.520 mm", wheelbase:"2.010 mm", clearance:"150 mm", weight:"~760 kg", seats:"4 chỗ"},
+    variants:[
+      {color:"Xanh", hex:"#3F8F5B", img:"1765704983-Vinfast-Minio-Green-Mau-Xanh-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:269000000, now:252060000, sold:130},
+      {color:"Hồng", hex:"#EEC3CE", img:"1765705639-Vinfast-Minio-Green-Mau-Hong-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:269000000, now:252860000, sold:154},
+      {color:"Vàng", hex:"#E8C339", img:"1770170088-Vinfast-Minio-Green-Mau-Vang-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:269000000, now:252680000, sold:142},
+      {color:"Đen", hex:"#26282C", img:"1765705620-Vinfast-Minio-Green-Mau-Den-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:269000000, now:252680000, sold:133},
+      {color:"Bạc", hex:"#C8CCD1", img:"1765705590-Vinfast-Minio-Green-Mau-Bac-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:269000000, now:252680000, sold:147},
+      {color:"Đỏ", hex:"#C43B3B", img:"1765705575-Vinfast-Minio-Green-Mau-Do-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:269000000, now:252680000, sold:135},
+    ]
+  },
+  {
+    id:"limo", name:"VinFast Limo Green", tagline:"Xe 7 chỗ chuyên dụng cho dịch vụ vận tải, taxi.", category:"mpv",
+    sold_total:"1,489 xe",
+    desc:"Limo Green là mẫu MPV điện 7 chỗ được thiết kế chuyên biệt cho dịch vụ vận tải, taxi công nghệ. Khoang hành khách rộng rãi, chi phí vận hành thấp giúp tối ưu lợi nhuận cho tài xế và doanh nghiệp vận tải.",
+    specs:{range:"401 km/sạc đầy (NEDC)", power:"150 kW (~201 hp)", torque:"310 Nm", accel:"—", fastcharge:"27 phút (10–70%)", battery:"LFP 59,6 kWh", dims:"4.751 × 1.818 × 1.750 mm", wheelbase:"2.798 mm", clearance:"180 mm", weight:"~2.100 kg", seats:"7 chỗ"},
+    variants:[
+      {color:"Trắng", hex:"#EDEFF1", img:"1778317446-VinFast-Limo-Green-Mau-Trang-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:704060000, now:704060000, sold:144},
+      {color:"Vàng", hex:"#E8C339", img:"1770170209-VinFast-Limo-Green-Mau-Vang-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:749000000, now:704060000, sold:655},
+      {color:"Bạc", hex:"#C8CCD1", img:"1752314566-VinFast-Limo-Green-Mau-Bac-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:749000000, now:704060000, sold:153},
+      {color:"Đỏ", hex:"#C43B3B", img:"1752314098-VinFast-Limo-Green-Mau-Do-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:749000000, now:704060000, sold:216},
+      {color:"Đen", hex:"#26282C", img:"1752313455-VinFast-Limo-Green-Mau-Den-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:749000000, now:704060000, sold:321},
+    ]
+  },
+  {
+    id:"ecvan", name:"VinFast EC Van", tagline:"Xe điện chở hàng cỡ nhỏ, tối ưu cho kinh doanh.", category:"van",
+    sold_total:"707 xe",
+    desc:"EC Van là mẫu xe điện chở hàng cỡ nhỏ, khoang chứa hàng tối ưu cho giao nhận và vận chuyển trong đô thị. Chi phí nhiên liệu và bảo trì thấp giúp giảm chi phí vận hành cho hộ kinh doanh, tiểu thương.",
+    specs:{range:"221 km/sạc đầy (NEDC)", power:"50 kW (~67 hp)", torque:"150 Nm", accel:"—", fastcharge:"—", battery:"LFP 42 kWh", dims:"4.470 × 1.680 × 1.972 mm", wheelbase:"2.649 mm", clearance:"160 mm", weight:"~1.400 kg", seats:"2 chỗ + khoang hàng ~1,8 m³"},
+    variants:[
+      {color:"Xanh ngọc", hex:"#2FA396", img:"1765891150-Vinfast-EC-Van-Mau-Xanh-Ngoc-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:285000000, now:267900000, sold:149},
+      {color:"Xanh rêu", hex:"#6B7A4F", img:"1765890810-Vinfast-EC-Van-Mau-Xanh-Reu-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:285000000, now:267900000, sold:144},
+      {color:"Trắng", hex:"#EDEFF1", img:"1765890546-Vinfast-EC-Van-Mau-Trang-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:285000000, now:267900000, sold:147},
+      {color:"Vàng", hex:"#E8C339", img:"1765890178-Vinfast-EC-Van-Mau-Vang-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:285000000, now:267900000, sold:132},
+      {color:"Đỏ", hex:"#C43B3B", img:"1765889841-Vinfast-EC-Van-Mau-Do-Gia-Lan-Banh-Thong-So-Tinh-Nang.jpg", old:285000000, now:267900000, sold:135},
+    ]
+  },
+  {
+    id:"mpv7", name:"VinFast VF MPV 7", tagline:"MPV 7 chỗ đa dụng cho gia đình và kinh doanh.", category:"mpv",
+    sold_total:"756 xe",
+    desc:"VF MPV 7 là mẫu MPV điện 7 chỗ đa dụng, phù hợp cho cả nhu cầu gia đình lẫn kinh doanh dịch vụ vận tải hành khách. Không gian nội thất linh hoạt, cốp rộng, phù hợp di chuyển đường dài nhiều thành viên.",
+    specs:{range:"~380 km/sạc đầy (tham khảo)", power:"~150 kW (~201 hp, tham khảo)", torque:"~310 Nm (tham khảo)", accel:"—", fastcharge:"~27 phút (10–70%, tham khảo)", battery:"LFP (tham khảo)", dims:"~4.750 × 1.860 × 1.700 mm", wheelbase:"~2.800 mm", clearance:"~180 mm", weight:"~2.000 kg", seats:"7 chỗ"},
+    variants:[
+      {color:"Xám", hex:"#8A8F98", img:"1775052030-Xe-VinFast-VF-MPV-7-Mau-Xam.jpg", old:819000000, now:819000000, sold:139},
+      {color:"Nâu", hex:"#7A5A3F", img:"1775051323-Xe-VinFast-VF-MPV-7-Mau-Nau.jpg", old:819000000, now:819000000, sold:113},
+      {color:"Xanh", hex:"#2D63B8", img:"1775050731-Xe-VinFast-VF-MPV-7-Mau-Xanh.jpg", old:819000000, now:819000000, sold:122},
+      {color:"Đen", hex:"#26282C", img:"1775050252-Xe-VinFast-VF-MPV-7-Mau-Den.jpg", old:819000000, now:819000000, sold:120},
+      {color:"Trắng", hex:"#EDEFF1", img:"1775049609-Xe-VinFast-VF-MPV-7-Mau-Trang.jpg", old:819000000, now:819000000, sold:141},
+      {color:"Đỏ", hex:"#C43B3B", img:"1775048655-Xe-VinFast-VF-MPV-7-Mau-Do.jpg", old:819000000, now:819000000, sold:121},
+    ]
+  },
+];
+
+const news = [
+  {img:"1736045826-vi-VinFast-vuon-len-chiem-linh-thi-phan-o-t.jpg", date:"05/01/2025", title:"VinFast vươn lên chiếm lĩnh thị phần ô tô Việt Nam", desc:"Chỉ sau 5 năm gia nhập thị trường, VinFast đã khẳng định vị thế và trở thành hãng xe bán chạy nhất trong nước."},
+  {img:"1736046657-vi-VinFast-khoi-dau-chien-luoc-quoc-te-ban-.jpg", date:"05/01/2025", title:"VinFast khởi đầu chiến lược quốc tế với VF5 tại Indonesia", desc:"VF5 là mẫu xe được ưa chuộng nhất, góp phần đưa VinFast ra thị trường quốc tế với cam kết vượt trội, hợp lý, hậu mãi."},
+  {img:"1736047421-vi-VinFast-mien-phi-dich-vu-sac-pin-trong-h.jpg", date:"05/01/2025", title:"VinFast miễn phí dịch vụ sạc pin đến hết 6/2027", desc:"Chính sách áp dụng cho toàn bộ khách hàng cá nhân đã và sẽ sở hữu xe điện VinFast."},
+];
+
+const PROMOTIONS = [
+  "Tặng gói phụ kiện chính hãng khi lăn bánh",
+  "Sạc pin miễn phí tại các trạm V-GREEN đến hết 30/06/2027",
+  "Sẵn xe đủ màu, giao ngay theo yêu cầu",
+  "Cứu hộ 24/7 miễn phí trên toàn quốc",
+  "Hỗ trợ đăng ký, đăng kiểm và giao xe tận nhà",
+  "Thu cũ đổi mới với giá trị ưu đãi cao",
+  "Hỗ trợ trả góp lãi suất ưu đãi, duyệt hồ sơ nhanh",
+];
+
+const SPEC_LABELS = [
+  ["range","Quãng đường/sạc đầy"],
+  ["power","Công suất động cơ"],
+  ["torque","Mô-men xoắn"],
+  ["accel","Tăng tốc 0–100 km/h"],
+  ["fastcharge","Sạc nhanh (10–70%)"],
+  ["battery","Dung lượng pin"],
+  ["dims","Kích thước D×R×C"],
+  ["wheelbase","Chiều dài cơ sở"],
+  ["clearance","Khoảng sáng gầm xe"],
+  ["weight","Trọng lượng không tải"],
+  ["seats","Số chỗ ngồi"],
+];
+
+/* Nội dung bài viết chi tiết (ngoại thất / nội thất / vận hành / kết luận)
+   cho từng dòng xe — hiển thị ở trang chi-tiet.html */
+const CONTENT = {
+  vf3:{
+    exterior:"VF3 gây ấn tượng với thân xe vuông vắn, các đường gân dập nổi khỏe khoắn và cụm đèn LED định vị hình chữ V đặc trưng của VinFast. Kích thước tổng thể chỉ hơn 3,1 m giúp xe cực kỳ linh hoạt khi len lỏi trong ngõ nhỏ hay tìm chỗ đỗ ở khu vực trung tâm.",
+    interior:"Khoang lái tối giản, tập trung vào màn hình cảm ứng trung tâm thay cho phần lớn nút bấm vật lý. Ghế bọc nỉ hai tông màu, hàng ghế sau gập gọn linh hoạt để mở rộng khoang chứa đồ khi cần.",
+    performance:"Động cơ điện đặt cầu sau cho cảm giác lái nhẹ nhàng, phù hợp di chuyển trong phố. Bán kính quay đầu nhỏ và trợ lực lái nhẹ giúp việc quay đầu, lùi xe hay đỗ song song trở nên dễ dàng ngay cả với người mới lái.",
+    conclusion:"Với mức giá dễ tiếp cận cùng chi phí vận hành thấp, VF3 phù hợp làm xe cá nhân đi lại hàng ngày, xe thứ hai trong gia đình hoặc phương tiện chạy dịch vụ công nghệ trong nội thành."
+  },
+  vf5:{
+    exterior:"VF5 Plus theo đuổi phong cách SUV đô thị trẻ trung với cản trước nhiều lớp, la-zăng thể thao và cụm đèn hậu liền mạch. Tỷ lệ thân xe cân đối giúp xe vừa gọn gàng vừa có độ vững chãi cần thiết khi di chuyển hỗn hợp trong phố và ngoại ô.",
+    interior:"Nội thất rộng rãi hơn so với cảm nhận bên ngoài nhờ tối ưu khoang động cơ điện, ghế ngồi êm và không gian để chân hàng ghế sau thoải mái. Màn hình giải trí trung tâm tích hợp điều khiển điều hòa, kết nối điện thoại và các tiện ích cơ bản.",
+    performance:"Công suất và mô-men xoắn được cân chỉnh phù hợp cho việc di chuyển trong đô thị lẫn các chặng đường ngắn liên tỉnh, tăng tốc êm ái mà không giật cục. Khoảng sáng gầm hợp lý giúp xe xử lý tốt các đoạn đường gồ ghề, ổ gà nhỏ thường gặp.",
+    conclusion:"VF5 Plus là lựa chọn cân bằng giữa giá bán, không gian sử dụng và chi phí vận hành — phù hợp cho gia đình trẻ hoặc chạy dịch vụ xe công nghệ, xe hợp đồng."
+  },
+  vf6:{
+    exterior:"VF6 sở hữu thiết kế cơ bắp với các hốc hút gió lớn, đường nét thân xe sắc sảo và cụm đèn LED ma trận hiện đại. Đây là mẫu SUV hạng B có tỷ lệ thân xe hài hòa, phù hợp cả trong phố lẫn khi ra ngoại thành.",
+    interior:"Cabin trang bị màn hình trung tâm cỡ lớn, hệ thống âm thanh và trợ lý ảo hỗ trợ điều khiển bằng giọng nói. Không gian hai hàng ghế rộng rãi, cốp sau đủ dùng cho những chuyến đi xa cùng gia đình.",
+    performance:"Bản Eco tập trung vào sự êm ái, tiết kiệm năng lượng trong khi bản Plus nâng công suất động cơ giúp khả năng tăng tốc và vượt xe linh hoạt hơn. Hệ thống treo được căn chỉnh để cân bằng giữa sự êm dịu và độ ổn định khi vào cua.",
+    conclusion:"VF6 phù hợp với khách hàng cần một chiếc SUV điện đa dụng cho cả công việc và gia đình, có thể lựa chọn bản Eco để tối ưu chi phí hoặc bản Plus để trải nghiệm vận hành mạnh mẽ hơn."
+  },
+  vf7:{
+    exterior:"VF7 mang ngôn ngữ thiết kế coupe-SUV với nóc xe vuốt dốc thể thao, cụm đèn full LED và bộ mâm lớn tạo điểm nhấn năng động. Thiết kế khí động học được chú trọng nhằm giảm lực cản và tối ưu quãng đường di chuyển.",
+    interior:"Nội thất tập trung vào trải nghiệm số hóa với màn hình giải trí kích thước lớn, tích hợp nhiều tính năng hỗ trợ lái và giải trí thông minh. Chất liệu ghế và táp-lô được hoàn thiện chỉn chu, mang lại cảm giác cao cấp trong tầm giá.",
+    performance:"Bản Plus sử dụng cấu hình hai mô-tơ dẫn động hai cầu, mang lại khả năng tăng tốc nhanh và độ bám đường tốt hơn trong điều kiện thời tiết xấu. Bản Eco một mô-tơ vẫn đảm bảo đủ sức kéo cho nhu cầu sử dụng hàng ngày với mức tiêu hao năng lượng thấp hơn.",
+    conclusion:"VF7 phù hợp với khách hàng yêu thích thiết kế thể thao, cần một chiếc SUV điện hạng C vừa thực dụng cho gia đình vừa có cá tính riêng khi di chuyển hàng ngày."
+  },
+  vf8:{
+    exterior:"VF8 gây chú ý với kích thước bề thế của phân khúc hạng D, lưới tản nhiệt cách điệu và cụm đèn LED tạo chữ ký nhận diện rõ nét. Thế hệ mới 2026 làm mới toàn bộ mảng thiết kế đầu và đuôi xe, hiện đại hơn so với bản Eco/Plus trước đó.",
+    interior:"Không gian nội thất hạng sang với vật liệu bọc cao cấp, hệ thống âm thanh và màn hình giải trí lớn, cùng nhiều tiện ích hỗ trợ người lái. Cốp xe rộng rãi, hàng ghế sau đủ để chân thoải mái cho các chuyến đi xa.",
+    performance:"Cấu hình hai mô-tơ mang lại khả năng tăng tốc mạnh mẽ, phù hợp cho cả di chuyển đô thị lẫn các hành trình đường trường. Dung lượng pin lớn giúp quãng đường di chuyển mỗi lần sạc đầy thuộc nhóm cao trong phân khúc.",
+    conclusion:"VF8 hướng đến khách hàng cần một chiếc SUV điện flagship tầm trung, vừa đủ sang trọng để sử dụng cá nhân, vừa đủ rộng rãi cho nhu cầu gia đình nhiều thành viên."
+  },
+  vf9:{
+    exterior:"VF9 là mẫu SUV cỡ lớn với thân xe đồ sộ, lưới tản nhiệt chữ V nổi bật và cụm đèn LED trải dài toàn bộ chiều ngang xe. Kích thước tổng thể mang lại sự hiện diện mạnh mẽ trên đường, phù hợp hình ảnh flagship của thương hiệu.",
+    interior:"Không gian ba hàng ghế rộng rãi, có thể tùy chọn cấu hình 6 hoặc 7 chỗ tùy nhu cầu sử dụng. Trang bị tiện nghi cao cấp như màn hình lớn, âm thanh vòm và hệ thống hỗ trợ lái nâng cao giúp trải nghiệm gần với phân khúc hạng sang.",
+    performance:"Cấu hình hai mô-tơ công suất lớn cho khả năng tăng tốc ấn tượng so với kích thước và trọng lượng xe. Dung lượng pin lớn giúp quãng đường di chuyển mỗi lần sạc thuộc nhóm xa nhất trong dải sản phẩm VinFast.",
+    conclusion:"VF9 phù hợp với gia đình đông thành viên hoặc khách hàng cần một chiếc SUV điện toàn diện, ưu tiên không gian rộng rãi và trang bị cao cấp cho các chuyến đi dài."
+  },
+  minio:{
+    exterior:"Minio Green có thiết kế nhỏ gọn, bo tròn thân thiện, tổng chiều dài chỉ hơn 3,1 m giúp xe cực kỳ dễ đỗ trong các khu vực chật hẹp của đô thị. Nhiều tùy chọn màu sắc tươi sáng phù hợp với khách hàng trẻ tuổi.",
+    interior:"Khoang lái đơn giản, ưu tiên sự tiện dụng với các phím điều khiển cơ bản dễ làm quen. Không gian đủ dùng cho 4 người di chuyển trong cự ly ngắn và trung bình trong thành phố.",
+    performance:"Công suất động cơ vừa đủ cho việc di chuyển trong phố với tốc độ ổn định, ưu tiên sự êm ái và tiết kiệm năng lượng hơn là cảm giác lái thể thao. Xe phù hợp với tốc độ lưu thông đô thị, không khuyến khích chạy đường trường tốc độ cao.",
+    conclusion:"Minio Green là lựa chọn tiết kiệm cho người mới bắt đầu sử dụng ô tô điện hoặc gia đình cần thêm một chiếc xe nhỏ gọn để di chuyển hàng ngày trong nội thành."
+  },
+  limo:{
+    exterior:"Limo Green mang thiết kế MPV thực dụng, tối ưu không gian chở khách hơn là kiểu dáng thể thao. Kích thước tổng thể phù hợp tiêu chuẩn xe dịch vụ, dễ nhận diện khi hoạt động taxi hoặc xe hợp đồng.",
+    interior:"Khoang hành khách rộng rãi với 7 chỗ ngồi, ưu tiên sự thoải mái cho hành khách trong các chuyến đi trong và ngoài thành phố. Vật liệu nội thất bền, dễ vệ sinh, phù hợp tần suất sử dụng cao của xe dịch vụ.",
+    performance:"Động cơ điện vận hành êm ái, giảm đáng kể tiếng ồn và độ rung so với xe xăng cùng phân khúc, mang lại trải nghiệm dễ chịu hơn cho hành khách. Chi phí năng lượng và bảo trì thấp giúp tối ưu lợi nhuận vận hành cho tài xế.",
+    conclusion:"Limo Green được thiết kế chuyên biệt cho nhu cầu kinh doanh vận tải, taxi công nghệ, giúp chủ xe tối ưu chi phí vận hành trong dài hạn."
+  },
+  ecvan:{
+    exterior:"EC Van có kiểu dáng van chở hàng gọn gàng, khoang chứa hàng phía sau được tối ưu về dung tích trong khi vẫn giữ kích thước tổng thể nhỏ gọn để dễ di chuyển trong phố.",
+    interior:"Khoang lái đơn giản, tập trung vào công năng với 2 chỗ ngồi phía trước, phần còn lại dành toàn bộ cho không gian chứa hàng hóa.",
+    performance:"Động cơ điện cho khả năng vận hành ổn định khi chở hàng trong đô thị, chi phí nhiên liệu và bảo trì thấp hơn đáng kể so với xe tải chạy xăng/dầu cùng tải trọng.",
+    conclusion:"EC Van phù hợp với các hộ kinh doanh, cửa hàng, dịch vụ giao nhận cần một phương tiện chở hàng cỡ nhỏ, tiết kiệm chi phí vận hành lâu dài."
+  },
+  mpv7:{
+    exterior:"VF MPV 7 có kiểu dáng MPV vuông vức, thực dụng, ưu tiên không gian sử dụng hơn là tính thể thao. Kích thước tổng thể phù hợp cho cả nhu cầu gia đình lẫn xe dịch vụ chở khách.",
+    interior:"Không gian 7 chỗ được bố trí linh hoạt, hàng ghế sau có thể gập để mở rộng khoang chứa đồ khi cần chở hàng hóa cồng kềnh.",
+    performance:"Động cơ điện vận hành êm ái, phù hợp cho các chuyến đi gia đình lẫn nhu cầu vận tải hành khách với chi phí năng lượng thấp hơn xe động cơ đốt trong.",
+    conclusion:"VF MPV 7 là lựa chọn đa dụng cho gia đình đông người hoặc mô hình kinh doanh vận tải hành khách cần một chiếc MPV điện 7 chỗ tiết kiệm chi phí vận hành."
+  },
+};
+
+const fmt = n => n.toLocaleString('vi-VN') + ' đ';
+
+window.MODELS = {};
+models.forEach(m => window.MODELS[m.id] = m);
+</script>
+
+<div class="mobile-cta">
+  <a href="tel:0911112286" class="btn btn-primary btn-sm">📞 Gọi ngay</a>
+  <button class="btn btn-ghost btn-sm" onclick="document.getElementById('lead-name').scrollIntoView({behavior:'smooth', block:'center'}); document.getElementById('lead-name').focus();">Để lại SĐT</button>
+</div>
+
+<script>
+window.currentIdx = {};
+
+const CAT_LABELS = {suv:"SUV", mini:"Mini đô thị", mpv:"MPV 7 chỗ", van:"Xe chở hàng"};
+
+function renderModel(m){
+  const v0 = m.variants[0];
+  return `
+  <div class="model-card" id="${m.id}">
+    <div class="visual">
+      <img id="img-${m.id}" src="${IMG_BASE}${v0.img}" alt="${m.name} ${v0.color}">
+      <div class="badge-sold">${m.sold_total} đã bán</div>
+      <div class="badge-cat">${CAT_LABELS[m.category] || ''}</div>
+    </div>
+    <div class="info">
+      <h3>${m.name}</h3>
+      <div class="tagline">${m.tagline}</div>
+      <div class="price-box" id="price-${m.id}">
+        ${renderPrice(v0)}
+      </div>
+      <div class="swatch-label">Màu: <span id="colorname-${m.id}">${v0.color}</span></div>
+      <div class="swatches">
+        ${m.variants.map((v,i)=>`<div class="swatch ${i===0?'active':''}" style="background:${v.hex}" title="${v.color}" onclick="selectVariant('${m.id}',${i})"></div>`).join('')}
+      </div>
+      <div class="sold-line" id="sold-${m.id}">Đã bán <b>${v0.sold}</b> xe màu ${v0.color}</div>
+      <div class="actions">
+        <a href="tel:0911112286" class="btn btn-primary btn-sm">Nhận báo giá</a>
+        <a href="tel:0911112286" class="btn btn-ghost btn-sm">Lái thử</a>
+      </div>
+      <button class="btn-detail" onclick="openDetail('${m.id}')">Xem chi tiết &amp; thông số kỹ thuật →</button>
+    </div>
+  </div>`;
+}
+
+function renderPrice(v){
+  if(v.old === v.now){
+    return `<span class="price-now">${fmt(v.now)}</span>`;
+  }
+  const pct = Math.round((1 - v.now/v.old)*100);
+  return `<span class="price-now">${fmt(v.now)}</span><span class="price-old">${fmt(v.old)}</span><span class="price-save">-${pct}%</span>`;
+}
+
+function selectVariant(id, idx){
+  window.currentIdx[id] = idx;
+  const m = window.MODELS[id];
+  const v = m.variants[idx];
+  document.getElementById('img-'+id).src = IMG_BASE + v.img;
+  document.getElementById('img-'+id).alt = m.name + ' ' + v.color;
+  document.getElementById('price-'+id).innerHTML = renderPrice(v);
+  document.getElementById('colorname-'+id).textContent = v.color;
+  document.getElementById('sold-'+id).innerHTML = `Đã bán <b>${v.sold}</b> xe màu ${v.color}`;
+  const swatches = document.querySelectorAll('#'+id+' .swatch');
+  swatches.forEach((s,i)=> s.classList.toggle('active', i===idx));
+
+  if(window.detailOpenId === id){
+    renderDetailPage(id, idx);
+  }
+}
+
+/* ===== bộ lọc + sắp xếp danh sách xe ===== */
+window.currentFilter = 'all';
+
+function parseSoldTotal(str){
+  return parseInt(String(str).replace(/[^\d]/g, ''), 10) || 0;
+}
+
+function applyFilters(){
+  let list = models.filter(m => window.currentFilter === 'all' || m.category === window.currentFilter);
+
+  const sortVal = document.getElementById('sort-select').value;
+  if(sortVal === 'price-asc') list = [...list].sort((a,b)=> a.variants[0].now - b.variants[0].now);
+  else if(sortVal === 'price-desc') list = [...list].sort((a,b)=> b.variants[0].now - a.variants[0].now);
+  else if(sortVal === 'bestseller') list = [...list].sort((a,b)=> parseSoldTotal(b.sold_total) - parseSoldTotal(a.sold_total));
+
+  const container = document.getElementById('model-container');
+  if(list.length === 0){
+    container.innerHTML = `<div class="filter-empty">Không có xe nào phù hợp với bộ lọc đã chọn.</div>`;
+    return;
+  }
+  container.innerHTML = list.map(renderModel).join('');
+}
+
+document.getElementById('filter-chips').addEventListener('click', (e) => {
+  const btn = e.target.closest('button[data-cat]');
+  if(!btn) return;
+  document.querySelectorAll('#filter-chips button').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  window.currentFilter = btn.dataset.cat;
+  applyFilters();
+});
+
+document.getElementById('sort-select').addEventListener('change', applyFilters);
+
+applyFilters();
+
+/* ===== form để lại số điện thoại ===== */
+const leadModelSelect = document.getElementById('lead-model');
+leadModelSelect.innerHTML += models.map(m => `<option value="${m.id}">${m.name}</option>`).join('');
+
+document.getElementById('leadForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const name = document.getElementById('lead-name').value.trim();
+  const phone = document.getElementById('lead-phone').value.trim();
+  const phoneOk = /^(0|\+84)[0-9]{9,10}$/.test(phone.replace(/[\s.-]/g,''));
+
+  if(!name){ document.getElementById('lead-name').focus(); return; }
+  if(!phoneOk){
+    alert('Vui lòng nhập số điện thoại Việt Nam hợp lệ (VD: 0912345678).');
+    document.getElementById('lead-phone').focus();
+    return;
+  }
+
+  /* GHI CHÚ CHO CHỦ WEB: form này hiện chưa nối với hệ thống lưu trữ/CRM nào.
+     Để nhận được yêu cầu tư vấn thực tế, hãy nối endpoint của bạn (Google Sheet,
+     CRM, Zalo OA, hoặc email) vào đoạn code dưới đây, ví dụ dùng fetch() gửi
+     tới một API, hoặc dịch vụ như Formspree/Google Apps Script. */
+
+  document.getElementById('lead-fields').style.display = 'none';
+  document.getElementById('lead-success').classList.add('show');
+});
+
+document.getElementById('news-container').innerHTML = news.map(n => `
+  <div class="news-card">
+    <img src="${IMG_BASE}${n.img}" alt="${n.title}">
+    <div class="n-body">
+      <div class="n-date">${n.date}</div>
+      <h4>${n.title}</h4>
+      <p>${n.desc}</p>
+    </div>
+  </div>`).join('');
+
+/* scroll progress rail */
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+  document.getElementById('rail').style.width = pct + '%';
+});
+
+/* ===== trang chi tiết mở rộng toàn màn hình ===== */
+window.detailOpenId = null;
+
+function selectDetailColor(id, idx){
+  selectVariant(id, idx);
+  document.getElementById('detailPage').scrollTop = 0;
+}
+
+function renderDetailPage(id, idx){
+  const m = window.MODELS[id];
+  const v = m.variants[idx];
+  const content = CONTENT[id] || {};
+
+  document.getElementById('dp-crumb-name').textContent = `${m.name} — ${v.color}`;
+  document.getElementById('dp-g-main').src = IMG_BASE + v.img;
+  document.getElementById('dp-g-main').alt = `${m.name} màu ${v.color}`;
+
+  document.getElementById('dp-g-thumbs').innerHTML = m.variants.map((vv,i) =>
+    `<div class="thumb ${i===idx?'active':''}" style="background:${vv.hex}" title="${vv.color}" onclick="selectDetailColor('${id}',${i})"></div>`
+  ).join('');
+
+  document.getElementById('dp-p-name').textContent = `${m.name} Màu ${v.color}`;
+  document.getElementById('dp-p-name2').textContent = m.name;
+  document.getElementById('dp-p-name3').textContent = m.name;
+  document.getElementById('dp-p-tagline').textContent = m.tagline;
+  document.getElementById('dp-p-price').innerHTML = renderPrice(v);
+  document.getElementById('dp-p-sold').innerHTML = `Đã bán <b>${v.sold}</b> xe màu ${v.color} · Tổng <b>${m.sold_total}</b> toàn dòng`;
+
+  document.getElementById('dp-p-promo').innerHTML = PROMOTIONS.map(p => `<li>${p}</li>`).join('');
+
+  document.getElementById('dp-spec-grid').innerHTML = SPEC_LABELS
+    .filter(([key]) => m.specs && m.specs[key] && m.specs[key] !== '—')
+    .map(([key,label]) => `<div class="spec-item"><div class="spec-lbl">${label}</div><div class="spec-val">${m.specs[key]}</div></div>`)
+    .join('');
+
+  document.getElementById('dp-c-intro').textContent = m.desc || '';
+  document.getElementById('dp-c-exterior').textContent = content.exterior || '';
+  document.getElementById('dp-c-interior').textContent = content.interior || '';
+  document.getElementById('dp-c-performance').textContent = content.performance || '';
+  document.getElementById('dp-c-conclusion').textContent = content.conclusion || '';
+
+  document.getElementById('dp-color-grid').innerHTML = m.variants.map((vv,i) => `
+    <div class="color-item ${i===idx?'active':''}" onclick="selectDetailColor('${id}',${i})">
+      <img src="${IMG_BASE}${vv.img}" alt="${m.name} màu ${vv.color}">
+      <div class="c-info">
+        <div class="c-name">${vv.color}</div>
+        <div class="c-price mono">${fmt(vv.now)}</div>
+      </div>
+    </div>`).join('');
+
+  document.getElementById('dp-other-models').innerHTML = models
+    .filter(mm => mm.id !== id)
+    .map(mm => `<a onclick="openDetail('${mm.id}')">${mm.name}<span class="om-price">${fmt(mm.variants[0].now)}</span></a>`)
+    .join('');
+}
+
+function openDetail(id){
+  const idx = window.currentIdx[id] || 0;
+  window.detailOpenId = id;
+  renderDetailPage(id, idx);
+  document.getElementById('detailPage').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  history.pushState({vfDetail:id}, '', '#chi-tiet-'+id);
+}
+
+function closeDetailPage(){
+  window.detailOpenId = null;
+  document.getElementById('detailPage').classList.remove('open');
+  document.body.style.overflow = '';
+  if(location.hash.startsWith('#chi-tiet-')) history.back();
+}
+
+window.addEventListener('popstate', () => {
+  if(window.detailOpenId && !location.hash.startsWith('#chi-tiet-')){
+    window.detailOpenId = null;
+    document.getElementById('detailPage').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+});
+
+document.addEventListener('keydown', (e) => {
+  if(e.key === 'Escape' && window.detailOpenId) closeDetailPage();
+});
+</script>
+</body>
+</html>
